@@ -1,1 +1,0 @@
-O sistema de cadastro de matriculas escolares MatEs (Matriculas Escolares) é uma aplicação desenvolvida para automatizar o processo de registro e gerenciamento de informações dos alunos matriculados em uma escola. Ele oferece uma interface intuitiva e eficiente para que os funcionários da escola e alunos possam cadastrar, atualizar e visualizar os alunos matriculados.
