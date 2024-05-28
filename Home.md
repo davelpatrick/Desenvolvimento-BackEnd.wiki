@@ -13,4 +13,4 @@ Por fim, o MatEs contribui para a sustentabilidade ambiental, reduzindo o consum
 Em resumo, o MatEs oferece conveniência, eficiência, transparência e sustentabilidade, melhorando significativamente a experiência de matrícula para todos os envolvidos no processo educacional.
 
 # Backlog do Sistema
-[Backlog do sistema]((https://github.com/users/davelpatrick/projects/1))
+[Backlog do sistema](https://github.com/users/davelpatrick/projects/1)
